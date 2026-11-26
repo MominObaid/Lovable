@@ -14,9 +14,9 @@ Android Kotlin Material3✨
 **Key Features**
 
 
-•🔐 Secure Authentication: Dynamic Login/Sign-up toggle with real-time validation and persistent session management.
+•🔐 **Secure Authentication** : Dynamic Login/Sign-up toggle with real-time validation and persistent session management.
 
-•📊 Interactive Dashboard: A grid-based stats overview showing messages, online members, tasks, and meetings.
+•📊 **Interactive Dashboard** : A grid-based stats overview showing messages, online members, tasks, and meetings.
 
 •📜 Activity Feed: Optimized RecyclerView with custom adapters to display real-time team updates (e.g., Sarah Chen posted in #general).
 
