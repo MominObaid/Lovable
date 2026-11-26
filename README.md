@@ -20,7 +20,7 @@ Android Kotlin Material3✨
 
 •📜 **Activity Feed** : Optimized RecyclerView with custom adapters to display real-time team updates (e.g., Sarah Chen posted in #general).
 
-•🗂 Navigation Drawer: A fully functional Material Design side menu for seamless navigation across the app.
+•🗂 **Navigation Drawer** : A fully functional Material Design side menu for seamless navigation across the app.
 
 •💎 Modern UI/UX:•Glassmorphism: Semi-transparent card effects using high-alpha hex colors.
 
