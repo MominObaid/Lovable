@@ -18,7 +18,7 @@ Android Kotlin Material3✨
 
 •📊 **Interactive Dashboard** : A grid-based stats overview showing messages, online members, tasks, and meetings.
 
-•📜 Activity Feed: Optimized RecyclerView with custom adapters to display real-time team updates (e.g., Sarah Chen posted in #general).
+•📜 **Activity Feed** : Optimized RecyclerView with custom adapters to display real-time team updates (e.g., Sarah Chen posted in #general).
 
 •🗂 Navigation Drawer: A fully functional Material Design side menu for seamless navigation across the app.
 
