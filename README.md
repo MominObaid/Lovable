@@ -24,7 +24,7 @@ Android Kotlin Material3✨
 
 •💎 **Modern UI/UX** :•Glassmorphism: Semi-transparent card effects using high-alpha hex colors.
 
-•Responsive Design: Uses ConstraintLayout and Guidelines to ensure perfect alignment across all screen sizes.
+•**Responsive Design** : Uses ConstraintLayout and Guidelines to ensure perfect alignment across all screen sizes.
 
 •Auto-Ellipsize: Smart text handling to prevent layout breaking on long channel names or hashtags.
 
