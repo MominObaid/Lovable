@@ -26,7 +26,7 @@ Android Kotlin Material3✨
 
 •**Responsive Design** : Uses ConstraintLayout and Guidelines to ensure perfect alignment across all screen sizes.
 
-•Auto-Ellipsize: Smart text handling to prevent layout breaking on long channel names or hashtags.
+•**Auto-Ellipsize** : Smart text handling to prevent layout breaking on long channel names or hashtags.
 
 
 
