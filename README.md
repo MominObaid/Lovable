@@ -22,7 +22,7 @@ Android Kotlin Material3✨
 
 •🗂 **Navigation Drawer** : A fully functional Material Design side menu for seamless navigation across the app.
 
-•💎 Modern UI/UX:•Glassmorphism: Semi-transparent card effects using high-alpha hex colors.
+•💎 **Modern UI/UX** :•Glassmorphism: Semi-transparent card effects using high-alpha hex colors.
 
 •Responsive Design: Uses ConstraintLayout and Guidelines to ensure perfect alignment across all screen sizes.
 
