@@ -33,7 +33,7 @@ Android Kotlin Material3✨
 🛠 **Tech Stack**
 
 
-•Language: Kotlin
+•**Language**: _Kotlin_
 
 •UI Framework: XML with Material Components (M3)
 
