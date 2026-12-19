@@ -35,7 +35,7 @@ Android Kotlin Material3✨
 
 •**Language** : _Kotlin_
 
-•UI Framework: XML with Material Components (M3)
+•**UI Framework** : XML with Material Components (M3)
 
 •Architecture: View Binding for null-safe view interactions.
 
